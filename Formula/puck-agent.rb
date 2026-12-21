@@ -1,28 +1,28 @@
 class PuckAgent < Formula
   desc "Privacy-first network intelligence agent"
   homepage "https://puck.data-tier.com"
-  version "1.5.0"
+  version "1.6.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/data-tier/homebrew-puck/releases/download/v#{version}/puck-agent-darwin-arm64"
-      sha256 "720d56460e047f1b8546fc43a2f888130684c7f2e1a974126328b1f0e0f9321c"
+      sha256 "b6a720935940a0e8e5c66c79bedaadd2a9b2534cf00696e7f89b541500347b38"
     end
     on_intel do
       url "https://github.com/data-tier/homebrew-puck/releases/download/v#{version}/puck-agent-darwin-amd64"
-      sha256 "0bd4606c3a16e7041ba1767234789dbc47ad7c84d7ffecb989ac1ceba545d9ee"
+      sha256 "dbd4af55db6c092ac380deab1c802be3233202441b501c195ffc49f6c83e00da"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/data-tier/homebrew-puck/releases/download/v#{version}/puck-agent-linux-arm64"
-      sha256 "76cbbfe4b021e938f8f06c084a60c99cb6c30d34a619d968f1a064a02a892446"
+      sha256 "59ff1eb23219e7a9889d3cab2e82a745ac98c2be94df4a14ee7cab258fec708a"
     end
     on_intel do
       url "https://github.com/data-tier/homebrew-puck/releases/download/v#{version}/puck-agent-linux-amd64"
-      sha256 "7cd534a1220e82bf25b2c65c26c4a0b484f6a2b8205f525c5def86b3fdf5e278"
+      sha256 "eeb0b4411be94dfb4bd4a59480ff059a06dde9e9859130031e2a0044c738f132"
     end
   end
 
